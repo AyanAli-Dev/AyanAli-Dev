@@ -28,21 +28,24 @@
 ### Featured Projects
 
 - **Dar Al-Quran Academy** - [Live Website](https://ayanali-dev.github.io/Dar-Al-Quran-Academy/) | [GitHub](https://github.com/AyanAli-Dev/Dar-Al-Quran-Academy)
-- Weather App - [GitHub](https://github.com/AyanAli-Dev/weather-app)
-- Developer Portfolio - [GitHub](https://github.com/AyanAli-Dev/developer-portfolio)
-- 【entity-Apple¦canonical_name=Apple】 Store Website - [GitHub](https://github.com/AyanAli-Dev/Apple-store-website)
+- **LearnHub Online Course Platform** - [GitHub](https://github.com/AyanAli-Dev/LearnHub-Online-Course-Platform)
+- **WorkHive Freelancing Platform** - [GitHub](https://github.com/AyanAli-Dev/WorkHive-Freelancing-Platform)
+- **E-commerce Website** - [GitHub](https://github.com/AyanAli-Dev/ecommerce-website)
+- **Apple Store Website** - [GitHub](https://github.com/AyanAli-Dev/Apple-store-website)
+- **Sales Dashboard** - [GitHub](https://github.com/AyanAli-Dev/Sales-Dashboard)
+- **AI Caption Generator** - [GitHub](https://github.com/AyanAli-Dev/AI-Caption-Generator)
 
 ---
 
 ### GitHub Stats
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=AyanAli-Dev&show_icons=true&hide_border=true" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyanAli-Dev&layout=compact&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=AyanAli-Dev&show_icons=true&hide_border=true&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyanAli-Dev&layout=compact&hide_border=true&theme=tokyonight" />
 </div>
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=AyanAli-Dev&label=Profile%20views&color=111111&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=AyanAli-Dev&label=Profile%20views&color=0969DA&style=flat" />
 </div>
 
 ---
