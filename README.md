@@ -2,7 +2,7 @@
 
 # Hi there, I'm Ayan Ali
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=7C6CF0&center=true&vCenter=true&width=700&lines=Aspiring+Full-Stack+Developer;React+%7C+PHP+%7C+MySQL+%7C+Python;Always+Learning+And+Building" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=0969DA&center=true&vCenter=true&width=700&lines=Aspiring+Full-Stack+Developer;React+%7C+PHP+%7C+MySQL+%7C+Python;Always+Learning+And+Building" alt="Typing SVG" />
 
 </div>
 
