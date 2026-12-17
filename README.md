@@ -1,18 +1,17 @@
 <div align="center">
 
-# Hi, I'm Ayan Ali
+# Hi there 👋, I'm Ayan Ali
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=111111&center=true&vCenter=true&width=700&lines=Aspiring+Software+Developer;Web+Developer;Founder+-+Dar+Al-Quran+Academy;HTML+%7C+CSS+%7C+JavaScript+%7C+PHP" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=7C6CF0&center=true&vCenter=true&width=700&lines=Web+Developer;HTML+%7C+CSS+%7C+JavaScript+%7C+React;Founder+-+Dar+Al-Quran+Academy;Always+Learning..." alt="Typing SVG" />
 
 </div>
 
 ### About Me
 
-I'm an ADSE learner passionate about building websites and web applications. I'm continuously learning new technologies and improving my coding skills.
-
 - Founder of **Dar Al-Quran Academy** - Learn Quran Online
+- I am currently growing my skills in **Web Development**
 - I love building responsive, clean and professional websites
-- Currently growing my skills in **Web Development**
+- Passionate about creating pixel-perfect designs and bringing them to life with code
 - Reach me at: **info@daralquran.com**
 
 ---
@@ -20,10 +19,10 @@ I'm an ADSE learner passionate about building websites and web applications. I'm
 ### Tech Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,php,mysql,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,php,mysql,py,git,github,vscode" />
 </div>
 
-**Skills:** HTML, CSS, JavaScript, PHP, MySQL, Bootstrap, REST APIs, JSON, CRUD Operations
+**Skills:** HTML, CSS, JavaScript, React, PHP, MySQL, Python, Bootstrap, REST APIs, JSON, CRUD Operations
 
 ---
 
