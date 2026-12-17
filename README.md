@@ -1,15 +1,14 @@
 <div align="center">
 
-# Hi there 👋, I'm Ayan Ali
+# Hi there, I'm Ayan Ali
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=7C6CF0&center=true&vCenter=true&width=700&lines=Web+Developer;HTML+%7C+CSS+%7C+JavaScript+%7C+React;Founder+-+Dar+Al-Quran+Academy;Always+Learning..." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=7C6CF0&center=true&vCenter=true&width=700&lines=Aspiring+Full-Stack+Developer;React+%7C+PHP+%7C+MySQL+%7C+Python;Always+Learning+And+Building" alt="Typing SVG" />
 
 </div>
 
 ### About Me
 
-- Founder of **Dar Al-Quran Academy** - Learn Quran Online
-- I am currently growing my skills in **Web Development**
+- I am currently growing my skills in **Full Stack Development**
 - I love building responsive, clean and professional websites
 - Passionate about creating pixel-perfect designs and bringing them to life with code
 - Reach me at: **info@daralquran.com**
