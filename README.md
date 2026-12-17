@@ -20,7 +20,7 @@ I'm an ADSE learner passionate about building websites and web applications. I'm
 ### Tech Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,php,mysql,git,github,vscode,photoshop" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,php,mysql,git,github,vscode" />
 </div>
 
 **Skills:** HTML, CSS, JavaScript, PHP, MySQL, Bootstrap, REST APIs, JSON, CRUD Operations
